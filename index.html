@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Offline Card Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div>
+      <h1 id="appTitle">Card Tracker</h1>
+      <p id="summary">Loading...</p>
+    </div>
+    <div class="actions">
+      <button id="expandAll">Expand all</button>
+      <button id="collapseAll">Collapse all</button>
+      <button id="neededList">Needed list</button>
+      <label class="fileButton">
+        Import JSON
+        <input id="importFile" type="file" accept="application/json" />
+      </label>
+      <button id="exportJson">Export JSON</button>
+    </div>
+  </header>
+
+  <section class="toolbar">
+    <input id="search" type="search" placeholder="Search year, set, card #, tag..." />
+    <select id="statusFilter">
+      <option value="">All statuses</option>
+      <option value="needed">Needed</option>
+      <option value="watching">Watching</option>
+      <option value="offer-sent">Offer Sent</option>
+      <option value="bought">Bought</option>
+      <option value="own">Own</option>
+    </select>
+    <div class="legend" id="legend"></div>
+  </section>
+
+  <main id="tree"></main>
+
+  <dialog id="neededDialog">
+    <form method="dialog">
+      <div class="dialogHeader">
+        <h2>Needed / still actionable list</h2>
+        <button>Close</button>
+      </div>
+    </form>
+    <p>Excludes Own, Bought, and Offer Sent.</p>
+    <div class="dialogActions">
+      <button id="copyNeeded">Copy text</button>
+      <button id="printNeeded">Open printable view</button>
+    </div>
+    <textarea id="neededOutput" readonly></textarea>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

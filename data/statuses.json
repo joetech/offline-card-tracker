@@ -1,0 +1,825 @@
+{
+  "player": "Rowdy Tellez",
+  "updated": "2026-06-23T04:43:14.810Z",
+  "cards": {
+    "2013-leaf-power-showcase-patch-autographs-bronze-rt1-27": "own",
+    "2013-leaf-power-showcase-jersey-autographs-printing-plates-black-n-a-rt1-13": "own",
+    "2014-bowman-89-bowman-is-back-silver-diamond-refractors-bc-bib89rt-38": "own",
+    "2015-topps-heritage-minors-77-54": "own",
+    "2015-topps-heritage-minors-road-to-the-show-rtts23-63": "own",
+    "2016-bowman-chrome-prospects-gold-refractors-bcp132-70": "own",
+    "2016-bowman-chrome-prospects-orange-refractors-bcp132-73": "own",
+    "2016-bowman-chrome-prospects-purple-refractors-bcp132-79": "own",
+    "2016-bowman-prospects-blue-bp132-84": "own",
+    "2016-bowman-prospects-gold-bp132-85": "own",
+    "2016-bowman-prospects-purple-bp132-93": "own",
+    "2016-bowman-prospects-silver-bp132-95": "own",
+    "2016-bowman-prospects-yellow-bp132-96": "own",
+    "2016-bowman-chrome-prospects-bcp132-67": "own",
+    "2016-bowman-prospects-bp132-83": "own",
+    "2016-topps-heritage-minors-124-98": "own",
+    "2017-bowman-chrome-mini-prospects-70th-blue-refractors-bcp177-103": "own",
+    "2017-bowman-chrome-mini-prospects-black-shimmer-refractors-bcp177-104": "own",
+    "2017-bowman-chrome-mini-prospects-blue-shimmer-refractors-bcp177-105": "own",
+    "2017-bowman-chrome-mini-prospects-gold-refractors-bcp177-106": "own",
+    "2017-bowman-chrome-mini-prospects-green-refractors-bcp177-107": "own",
+    "2017-bowman-chrome-mini-prospects-orange-refractors-bcp177-108": "own",
+    "2017-bowman-chrome-mini-prospects-refractors-bcp177-114": "own",
+    "2017-bowman-chrome-prospects-70th-blue-refractors-bcp177-117": "own",
+    "2017-bowman-chrome-prospects-blue-refractors-bcp177-119": "own",
+    "2017-bowman-chrome-prospects-blue-shimmer-refractors-bcp177-120": "own",
+    "2017-bowman-chrome-prospects-gold-shimmer-refractors-bcp177-122": "own",
+    "2017-bowman-chrome-prospects-green-shimmer-refractors-bcp177-124": "own",
+    "2017-bowman-chrome-prospects-purple-refractors-bcp177-131": "own",
+    "2017-bowman-chrome-prospects-purple-shimmer-refractors-bcp177-132": "own",
+    "2017-bowman-chrome-prospects-refractors-bcp177-134": "own",
+    "2017-bowman-chrome-mini-prospects-bcp177-102": "own",
+    "2017-bowman-chrome-prospects-bcp177-116": "own",
+    "2017-topps-heritage-minors-16-138": "own",
+    "2018-bowman-chrome-prospects-aqua-refractors-bcp11-155": "own",
+    "2018-bowman-chrome-prospects-atomic-refractors-bcp11-157": "own",
+    "2018-bowman-chrome-prospects-blue-shimmer-refractors-bcp11-159": "own",
+    "2018-bowman-chrome-prospects-green-shimmer-refractors-bcp11-165": "own",
+    "2018-bowman-chrome-prospects-orange-refractors-bcp11-166": "own",
+    "2018-bowman-chrome-prospects-orange-shimmer-refractors-bcp11-167": "own",
+    "2018-bowman-chrome-prospects-purple-refractors-bcp11-172": "own",
+    "2018-bowman-chrome-prospects-refractors-bcp11-175": "own",
+    "2018-bowman-prospects-blue-bp11-184": "own",
+    "2018-bowman-prospects-camo-bp11-185": "own",
+    "2018-bowman-prospects-green-bp11-187": "own",
+    "2018-bowman-prospects-purple-bp11-194": "own",
+    "2018-bowman-prospects-sky-blue-bp11-196": "own",
+    "2018-bowman-prospects-bp11-183": "own",
+    "2018-topps-now-373-373-699-199": "own",
+    "2018-topps-now-482-482-693-198": "own",
+    "2019-absolute-rookie-autographs-red-46-214": "own",
+    "2019-bowman-platinum-16-241": "own",
+    "2019-bowman-platinum-blue-16-242": "own",
+    "2019-bowman-platinum-foilfractor-n-a-16-243": "own",
+    "2019-bowman-platinum-gold-16-244": "own",
+    "2019-bowman-platinum-green-16-245": "own",
+    "2019-bowman-platinum-ice-16-246": "own",
+    "2019-bowman-platinum-orange-16-247": "own",
+    "2019-bowman-platinum-purple-16-249": "own",
+    "2019-bowman-platinum-sky-blue-16-258": "own",
+    "2019-bowman-28-217": "own",
+    "2019-bowman-blue-28-220": "own",
+    "2019-bowman-chrome-blue-refractors-28-222": "own",
+    "2019-bowman-chrome-gold-refractors-28-223": "own",
+    "2019-bowman-chrome-green-refractors-28-224": "own",
+    "2019-bowman-chrome-orange-refractors-28-230": "own",
+    "2019-bowman-chrome-purple-refractors-28-231": "own",
+    "2019-bowman-chrome-refractors-28-233": "own",
+    "2019-bowman-gold-28-236": "own",
+    "2019-bowman-green-28-237": "own",
+    "2019-bowman-orange-28-240": "own",
+    "2019-bowman-purple-28-263": "own",
+    "2019-bowman-sky-blue-28-265": "own",
+    "2019-bowman-sterling-rookies-black-atomic-refractors-n-a-bsr62-269": "own",
+    "2019-bowman-sterling-rookies-blue-refractors-bsr62-270": "own",
+    "2019-bowman-sterling-rookies-gold-refractors-bsr62-271": "own",
+    "2019-bowman-sterling-rookies-printing-plates-black-n-a-bsr62-272": "own",
+    "2019-bowman-sterling-rookies-printing-plates-cyan-n-a-bsr62-273": "own",
+    "2019-bowman-sterling-rookies-printing-plates-yellow-n-a-bsr62-275": "own",
+    "2019-bowman-sterling-rookies-red-refractors-n-a-bsr62-276": "own",
+    "2019-bowman-sterling-rookies-refractors-bsr62-277": "own",
+    "2019-bowman-sterling-rookies-speckle-refractors-bsr62-278": "own",
+    "2019-bowman-sterling-rookies-superfractors-n-a-bsr62-279": "own",
+    "2019-bowman-chrome-28-221": "own",
+    "2019-bowman-chrome-mega-box-rookie-of-the-year-favorites-green-refractors-royf11-226": "own",
+    "2019-bowman-chrome-mega-box-rookie-of-the-year-favorites-orange-refractors-royf11-227": "own",
+    "2019-bowman-chrome-mega-box-rookie-of-the-year-favorites-purple-refractors-royf11-228": "own",
+    "2019-bowman-chrome-mega-box-rookie-of-the-year-favorites-refractors-royf11-229": "own",
+    "2019-bowman-platinum-renowned-rookies-rr10-251": "own",
+    "2019-bowman-platinum-renowned-rookies-green-rr10-255": "own",
+    "2019-bowman-platinum-renowned-rookies-orange-rr10-256": "own",
+    "2019-bowman-platinum-renowned-rookies-purple-rr10-257": "own",
+    "2019-bowman-sterling-rookies-bsr62-268": "own",
+    "2019-bowman-s-best-atomic-refractors-68-281": "own",
+    "2019-bowman-s-best-blue-refractors-68-294": "own",
+    "2019-bowman-s-best-gold-refractors-68-295": "own",
+    "2019-bowman-s-best-green-refractors-68-296": "own",
+    "2019-bowman-s-best-orange-refractors-68-297": "own",
+    "2019-bowman-s-best-purple-refractors-68-298": "own",
+    "2019-bowman-s-best-red-refractors-n-a-68-299": "own",
+    "2019-bowman-s-best-refractors-68-300": "own",
+    "2019-bowman-s-best-superfractors-n-a-68-301": "own",
+    "2019-bowman-s-best-best-of-19-autographs-atomic-refractors-b19rt-283": "own",
+    "2019-bowman-s-best-best-of-19-autographs-blue-refractors-b19rt-284": "own",
+    "2019-bowman-s-best-best-of-19-autographs-gold-refractors-b19rt-285": "own",
+    "2019-bowman-s-best-best-of-19-autographs-green-refractors-b19rt-286": "own",
+    "2019-bowman-s-best-best-of-19-autographs-red-refractors-n-a-b19rt-291": "own",
+    "2019-bowman-s-best-68-280": "own",
+    "2019-bowman-s-best-best-of-19-autographs-b19rt-282": "own",
+    "2019-diamond-kings-dk-material-signatures-holo-blue-25-42-309": "own",
+    "2019-diamond-kings-dk-materials-holo-blue-25-42-313": "own",
+    "2019-diamond-kings-dk-materials-holo-gold-49-42-314": "own",
+    "2019-diamond-kings-dk-materials-holo-silver-99-42-315": "own",
+    "2019-diamond-kings-dk-materials-purple-10-n-a-42-317": "own",
+    "2019-diamond-kings-dk-signatures-holo-blue-25-42-319": "own",
+    "2019-diamond-kings-dk-signatures-holo-gold-49-42-320": "own",
+    "2019-diamond-kings-dk-signatures-holo-silver-99-42-321": "own",
+    "2019-diamond-kings-artist-proof-141-303": "own",
+    "2019-diamond-kings-artist-proof-blue-141-304": "own",
+    "2019-diamond-kings-artist-proof-masterpiece-n-a-141-305": "own",
+    "2019-diamond-kings-blue-frame-141-307": "own",
+    "2019-diamond-kings-red-frame-141-324": "own",
+    "2019-diamond-kings-141-302": "own",
+    "2019-diamond-kings-dk-material-signatures-42-308": "own",
+    "2019-diamond-kings-dk-materials-42-312": "own",
+    "2019-diamond-kings-dk-signatures-42-318": "own",
+    "2019-diamond-kings-plum-frame-141-323": "own",
+    "2019-donruss-retro-239-325": "own",
+    "2019-donruss-optic-rated-rookies-signatures-black-38-366": "own",
+    "2019-donruss-optic-rated-rookies-signatures-black-cracked-ice-25-38-367": "own",
+    "2019-donruss-optic-rated-rookies-signatures-blue-75-38-368": "own",
+    "2019-donruss-optic-rated-rookies-signatures-gold-n-a-38-369": "own",
+    "2019-donruss-optic-rated-rookies-signatures-green-n-a-38-371": "own",
+    "2019-donruss-optic-rated-rookies-signatures-holo-38-372": "own",
+    "2019-donruss-optic-rated-rookies-signatures-light-blue-35-38-373": "own",
+    "2019-donruss-optic-rated-rookies-signatures-orange-99-38-374": "own",
+    "2019-donruss-optic-rated-rookies-signatures-pink-velocity-38-375": "own",
+    "2019-donruss-optic-rated-rookies-signatures-purple-125-38-376": "own",
+    "2019-donruss-optic-rated-rookies-signatures-red-50-38-377": "own",
+    "2019-donruss-optic-rated-rookies-signatures-teal-velocity-35-38-378": "own",
+    "2019-donruss-signature-series-blue-44-401": "own",
+    "2019-donruss-signature-series-green-n-a-44-403": "own",
+    "2019-donruss-signature-series-pink-firework-44-404": "own",
+    "2019-donruss-signature-series-red-44-405": "own",
+    "2019-donruss-optic-blue-rr-52-348": "own",
+    "2019-donruss-optic-blue-pandora-rr-52-350": "own",
+    "2019-donruss-optic-carolina-blue-rr-52-351": "own",
+    "2019-donruss-optic-carolina-blue-and-white-rr-52-352": "own",
+    "2019-donruss-optic-gold-rr-n-a-52-353": "own",
+    "2019-donruss-optic-green-cracked-ice-rr-n-a-52-356": "own",
+    "2019-donruss-optic-holo-rr-52-357": "own",
+    "2019-donruss-optic-lime-green-rr-52-358": "own",
+    "2019-donruss-optic-orange-rr-52-359": "own",
+    "2019-donruss-optic-pandora-rr-52-360": "own",
+    "2019-donruss-optic-pink-rr-52-361": "own",
+    "2019-donruss-optic-pink-velocity-rr-52-362": "own",
+    "2019-donruss-optic-purple-pandora-rr-52-363": "own",
+    "2019-donruss-optic-purple-stars-rr-52-364": "own",
+    "2019-donruss-optic-red-rr-52-379": "own",
+    "2019-donruss-optic-red-cracked-ice-rr-n-a-52-380": "own",
+    "2019-donruss-optic-red-pandora-rr-52-381": "own",
+    "2019-donruss-optic-red-wave-rr-52-382": "own",
+    "2019-donruss-optic-red-white-and-blue-150th-anniversary-rr-52-383": "own",
+    "2019-donruss-optic-teal-velocity-rr-52-384": "own",
+    "2019-donruss-optic-white-sparkles-rr-n-a-52-386": "own",
+    "2019-donruss-42-tribute-retro-239-328": "own",
+    "2019-donruss-42-tribute-variations-retro-239-329": "own",
+    "2019-donruss-150th-anniversary-retro-239-326": "own",
+    "2019-donruss-150th-anniversary-variations-retro-239-327": "own",
+    "2019-donruss-artist-proof-retro-n-a-239-330": "own",
+    "2019-donruss-artist-proof-variations-retro-n-a-239-331": "own",
+    "2019-donruss-career-stat-line-retro-14-n-a-239-332": "own",
+    "2019-donruss-career-stat-line-variations-retro-500-239-333": "own",
+    "2019-donruss-father-s-day-ribbon-retro-239-334": "own",
+    "2019-donruss-father-s-day-ribbon-variations-retro-239-335": "own",
+    "2019-donruss-holo-back-retro-239-336": "own",
+    "2019-donruss-holo-back-variations-retro-239-337": "own",
+    "2019-donruss-holo-orange-retro-239-338": "own",
+    "2019-donruss-holo-pink-retro-239-339": "own",
+    "2019-donruss-holo-purple-retro-239-340": "own",
+    "2019-donruss-holo-red-retro-239-341": "own",
+    "2019-donruss-independence-day-retro-239-342": "own",
+    "2019-donruss-independence-day-variations-retro-239-343": "own",
+    "2019-donruss-mother-s-day-ribbon-retro-239-344": "own",
+    "2019-donruss-mother-s-day-ribbon-variations-retro-239-345": "own",
+    "2019-donruss-press-proof-retro-n-a-239-387": "own",
+    "2019-donruss-season-stat-line-retro-329-239-397": "own",
+    "2019-donruss-season-stat-line-variations-retro-22-239-398": "own",
+    "2019-donruss-optic-rr-52-346": "own",
+    "2019-donruss-optic-rated-rookies-signatures-38-365": "own",
+    "2019-donruss-optic-we-the-people-rr-52-385": "own",
+    "2019-donruss-signature-series-44-399": "own",
+    "2019-donruss-variations-retro-239-406": "own",
+    "2019-finest-52-407": "own",
+    "2019-finest-blue-refractors-52-422": "own",
+    "2019-finest-gold-refractors-52-437": "own",
+    "2019-finest-green-refractors-52-438": "own",
+    "2019-finest-orange-refractors-52-439": "own",
+    "2019-finest-purple-refractors-52-440": "own",
+    "2019-finest-red-refractors-n-a-52-441": "own",
+    "2019-finest-refractors-52-442": "own",
+    "2019-finest-superfractors-n-a-52-443": "own",
+    "2019-finest-autographs-fart-412": "own",
+    "2019-finest-autographs-blue-refractors-fart-413": "own",
+    "2019-finest-autographs-gold-refractors-fart-414": "own",
+    "2019-finest-autographs-green-refractors-fart-415": "own",
+    "2019-finest-autographs-green-wave-refractors-fart-416": "own",
+    "2019-finest-autographs-orange-refractors-fart-417": "own",
+    "2019-finest-autographs-red-wave-refractors-n-a-fart-420": "own",
+    "2019-finest-firsts-autographs-blue-refractors-ffart-425": "own",
+    "2019-finest-firsts-autographs-gold-refractors-ffart-426": "own",
+    "2019-finest-firsts-autographs-green-refractors-ffart-427": "own",
+    "2019-finest-firsts-autographs-green-wave-refractors-ffart-428": "own",
+    "2019-finest-firsts-autographs-orange-refractors-ffart-429": "own",
+    "2019-finest-firsts-autographs-orange-wave-refractors-ffart-430": "own",
+    "2019-finest-firsts-gold-refractors-ffrt-434": "own",
+    "2019-finest-firsts-red-refractors-n-a-ffrt-435": "own",
+    "2019-finest-firsts-superfractors-n-a-ffrt-436": "own",
+    "2019-finest-firsts-autographs-ffart-424": "own",
+    "2019-finest-firsts-ffrt-423": "own",
+    "2019-immaculate-collection-rookie-matinee-dual-memorabilia-autographs-red-n-a-11-516": "own",
+    "2019-immaculate-collection-clutch-rookies-dual-memorabilia-autographs-green-n-a-13-454": "own",
+    "2019-immaculate-collection-batting-stance-memorabilia-autographs-17-445": "own",
+    "2019-immaculate-collection-batting-stance-memorabilia-autographs-prime-n-a-17-446": "own",
+    "2019-immaculate-collection-clutch-rookies-dual-memorabilia-autographs-49-13-452": "own",
+    "2019-immaculate-collection-dugout-collection-dual-memorabilia-autographs-25-40-461": "own",
+    "2019-immaculate-collection-dugout-collection-dual-memorabilia-autographs-brand-logo-n-a-40-462": "own",
+    "2019-immaculate-collection-dugout-collection-dual-memorabilia-autographs-laundry-tag-5-n-a-40-463": "own",
+    "2019-immaculate-collection-dugout-collection-dual-memorabilia-autographs-prime-10-n-a-40-464": "own",
+    "2019-immaculate-collection-immaculate-doubles-memorabilia-autographs-29-470": "own",
+    "2019-immaculate-collection-immaculate-jumbo-49-29-481": "own",
+    "2019-immaculate-collection-immaculate-jumbo-jackets-5-n-a-29-486": "own",
+    "2019-immaculate-collection-immaculate-swatches-29-492": "own",
+    "2019-immaculate-collection-immaculate-swatches-laundry-tag-10-n-a-29-496": "own",
+    "2019-immaculate-collection-immaculate-swatches-patch-8-n-a-29-498": "own",
+    "2019-immaculate-collection-immaculate-swatches-team-logo-15-n-a-29-499": "own",
+    "2019-immaculate-collection-rookie-material-autographs-buttons-n-a-29-506": "own",
+    "2019-panini-prizm-10-596": "own",
+    "2019-panini-prizm-prizms-blue-10-598": "own",
+    "2019-panini-prizm-prizms-blue-mojo-10-599": "own",
+    "2019-panini-prizm-prizms-blue-wave-10-600": "own",
+    "2019-panini-prizm-prizms-burgandy-shimmer-10-601": "own",
+    "2019-panini-prizm-prizms-carolina-blue-10-602": "own",
+    "2019-panini-prizm-prizms-cosmic-haze-10-603": "own",
+    "2019-panini-prizm-prizms-hyper-blue-10-607": "own",
+    "2019-panini-prizm-prizms-hyper-green-and-yellow-10-608": "own",
+    "2019-panini-prizm-prizms-hyper-purple-and-green-10-609": "own",
+    "2019-panini-prizm-prizms-lime-green-donut-circles-10-610": "own",
+    "2019-panini-prizm-prizms-navy-blue-kaleidoscope-10-611": "own",
+    "2019-panini-prizm-prizms-neon-orange-donut-circles-10-612": "own",
+    "2019-panini-prizm-prizms-pink-10-613": "own",
+    "2019-panini-prizm-prizms-power-plaid-10-614": "own",
+    "2019-panini-prizm-prizms-purple-10-615": "own",
+    "2019-panini-prizm-prizms-red-10-616": "own",
+    "2019-panini-prizm-prizms-red-mojo-10-617": "own",
+    "2019-panini-prizm-prizms-red-white-and-blue-10-618": "own",
+    "2019-panini-prizm-prizms-shimmer-n-a-10-619": "own",
+    "2019-panini-prizm-prizms-silver-10-620": "own",
+    "2019-panini-prizm-prizms-zebra-stripes-10-622": "own",
+    "2019-panini-prizm-rookie-autographs-19-623": "own",
+    "2019-panini-prizm-rookie-autographs-prizms-19-624": "own",
+    "2019-panini-prizm-rookie-autographs-prizms-blue-19-626": "own",
+    "2019-panini-prizm-rookie-autographs-prizms-blue-wave-60-19-627": "own",
+    "2019-panini-prizm-rookie-autographs-prizms-burgandy-shimmer-25-19-628": "own",
+    "2019-panini-prizm-rookie-autographs-prizms-carolina-blue-100-19-629": "own",
+    "2019-panini-prizm-rookie-autographs-prizms-forest-green-flash-n-a-19-630": "own",
+    "2019-panini-prizm-rookie-autographs-prizms-gold-n-a-19-631": "own",
+    "2019-panini-prizm-rookie-autographs-prizms-navy-blue-kaleidoscope-35-19-632": "own",
+    "2019-panini-prizm-rookie-autographs-prizms-power-plaid-75-19-633": "own",
+    "2019-panini-prizm-rookie-autographs-prizms-purple-50-19-634": "own",
+    "2019-panini-prizm-rookie-autographs-prizms-red-19-635": "own",
+    "2019-panini-prizm-rookie-autographs-prizms-red-white-and-blue-50-19-636": "own",
+    "2019-panini-prizm-rookie-autographs-prizms-snake-skin-50-19-638": "own",
+    "2019-panini-prizm-rookie-autographs-prizms-zebra-stripes-99-19-639": "own",
+    "2019-panini-national-treasures-rookie-signature-material-names-holo-gold-23-584": "own",
+    "2019-panini-national-treasures-rookie-signature-material-names-holo-silver-n-a-23-585": "own",
+    "2019-panini-america-s-pastime-material-signatures-black-n-a-28-526": "own",
+    "2019-panini-america-s-pastime-material-signatures-gold-28-527": "own",
+    "2019-panini-america-s-pastime-material-signatures-holo-silver-n-a-28-528": "own",
+    "2019-panini-leather-and-lumber-leather-and-lumber-triple-bat-jersey-relics-gold-299-40-551": "own",
+    "2019-panini-leather-and-lumber-leather-and-lumber-triple-jersey-relics-holo-silver-99-40-555": "own",
+    "2019-panini-chronicles-blue-42-535": "own",
+    "2019-panini-chronicles-green-n-a-42-536": "own",
+    "2019-panini-chronicles-light-blue-n-a-42-537": "own",
+    "2019-panini-chronicles-pink-42-538": "own",
+    "2019-panini-chronicles-red-42-543": "own",
+    "2019-panini-america-s-pastime-autographs-gold-45-519": "own",
+    "2019-panini-america-s-pastime-autographs-holo-silver-n-a-45-520": "own",
+    "2019-panini-america-s-pastime-autographs-printing-plates-yellow-n-a-45-524": "own",
+    "2019-panini-national-treasures-gold-jsy-49-48-574": "own",
+    "2019-panini-national-treasures-holo-gold-jsy-25-48-575": "own",
+    "2019-panini-leather-and-lumber-rookie-baseball-signatures-black-125-107-556": "own",
+    "2019-panini-leather-and-lumber-rookie-baseball-signatures-black-gold-107-557": "own",
+    "2019-panini-leather-and-lumber-rookie-baseball-signatures-blue-99-107-558": "own",
+    "2019-panini-leather-and-lumber-rookie-baseball-signatures-gold-n-a-107-559": "own",
+    "2019-panini-leather-and-lumber-rookie-baseball-signatures-light-blue-50-107-561": "own",
+    "2019-panini-leather-and-lumber-rookie-baseball-signatures-pink-75-107-562": "own",
+    "2019-panini-leather-and-lumber-rookie-lumber-signatures-black-n-a-107-569": "own",
+    "2019-panini-leather-and-lumber-rookie-lumber-signatures-blue-99-107-570": "own",
+    "2019-panini-leather-and-lumber-rookie-lumber-signatures-holo-silver-107-571": "own",
+    "2019-panini-america-s-pastime-autographs-45-517": "own",
+    "2019-panini-america-s-pastime-material-signatures-28-525": "own",
+    "2019-panini-chronicles-42-533": "own",
+    "2019-panini-leather-and-lumber-149-107-549": "own",
+    "2019-panini-leather-and-lumber-leather-and-lumber-triple-bat-jersey-relics-40-550": "own",
+    "2019-panini-leather-and-lumber-leather-and-lumber-triple-jersey-relics-40-554": "own",
+    "2019-panini-leather-and-lumber-rookie-leather-signatures-149-107-564": "own",
+    "2019-panini-leather-and-lumber-rookie-leather-signatures-dark-brown-99-107-567": "own",
+    "2019-panini-leather-and-lumber-rookie-lumber-signatures-149-107-568": "own",
+    "2019-panini-national-treasures-jsy-99-48-572": "own",
+    "2019-panini-national-treasures-rookie-signature-material-names-23-582": "own",
+    "2019-topps-fire-blue-15-853": "own",
+    "2019-topps-fire-gold-mint-15-855": "own",
+    "2019-topps-fire-green-15-856": "own",
+    "2019-topps-fire-orange-15-860": "own",
+    "2019-topps-fire-purple-15-861": "own",
+    "2019-topps-gallery-artist-proof-18-875": "own",
+    "2019-topps-gallery-autographs-blue-18-877": "own",
+    "2019-topps-gallery-autographs-green-18-878": "own",
+    "2019-topps-gallery-autographs-orange-18-879": "own",
+    "2019-topps-gallery-blue-18-881": "own",
+    "2019-topps-gallery-green-18-883": "own",
+    "2019-topps-gallery-orange-18-884": "own",
+    "2019-topps-gallery-printing-plates-yellow-n-a-18-888": "own",
+    "2019-topps-archives-blue-34-736": "own",
+    "2019-topps-archives-gold-foilboard-n-a-34-739": "own",
+    "2019-topps-archives-purple-34-740": "own",
+    "2019-topps-archives-silver-34-741": "own",
+    "2019-topps-high-tek-black-59-924": "own",
+    "2019-topps-high-tek-blue-59-925": "own",
+    "2019-topps-high-tek-green-59-932": "own",
+    "2019-topps-high-tek-orange-59-933": "own",
+    "2019-topps-high-tek-pink-59-934": "own",
+    "2019-topps-high-tek-purple-59-935": "own",
+    "2019-topps-high-tek-red-n-a-59-936": "own",
+    "2019-topps-high-tek-white-59-937": "own",
+    "2019-topps-inception-blue-80-941": "own",
+    "2019-topps-inception-green-80-942": "own",
+    "2019-topps-inception-orange-80-949": "own",
+    "2019-topps-inception-purple-80-960": "own",
+    "2019-topps-inception-red-80-961": "own",
+    "2019-topps-opening-day-purple-foil-112-17": "own",
+    "2019-topps-opening-day-red-foil-112-18": "own",
+    "2019-topps-big-league-artist-rendition-black-and-white-222-745": "own",
+    "2019-topps-big-league-blue-222-747": "own",
+    "2019-topps-big-league-gold-222-749": "own",
+    "2019-topps-big-league-rainbow-foil-222-751": "own",
+    "2019-topps-gypsy-queen-black-n-a-276-901": "own",
+    "2019-topps-gypsy-queen-black-and-white-276-902": "own",
+    "2019-topps-gypsy-queen-green-276-904": "own",
+    "2019-topps-gypsy-queen-purple-276-907": "own",
+    "2019-topps-gypsy-queen-red-n-a-276-908": "own",
+    "2019-topps-allen-and-ginter-mini-black-border-354-711": "own",
+    "2019-topps-allen-and-ginter-mini-gold-border-354-717": "own",
+    "2019-topps-big-league-artist-rendition-black-and-white-395-746": "own",
+    "2019-topps-big-league-blue-395-748": "own",
+    "2019-topps-big-league-gold-395-750": "own",
+    "2019-topps-big-league-rainbow-foil-395-752": "own",
+    "2019-topps-chrome-sapphire-orange-556-821": "own",
+    "2019-topps-chrome-sapphire-purple-n-a-556-822": "own",
+    "2019-topps-chrome-sapphire-red-n-a-556-823": "own",
+    "2019-topps-allen-and-ginter-354-705": "own",
+    "2019-topps-allen-and-ginter-mini-354-709": "own",
+    "2019-topps-allen-and-ginter-mini-a-and-g-back-354-710": "own",
+    "2019-topps-allen-and-ginter-x-354-719": "own",
+    "2019-topps-allen-and-ginter-x-mini-354-720": "own",
+    "2019-topps-archives-34-728": "own",
+    "2019-topps-archives-323-729": "own",
+    "2019-topps-archives-coins-c8-737": "own",
+    "2019-topps-big-league-222-743": "own",
+    "2019-topps-big-league-395-744": "own",
+    "2019-topps-big-league-rookie-republic-autographs-rrart-755": "own",
+    "2019-topps-clearly-authentic-autographs-caart-836": "own",
+    "2019-topps-clearly-authentic-autographs-black-caart-837": "own",
+    "2019-topps-clearly-authentic-autographs-blue-caart-838": "own",
+    "2019-topps-clearly-authentic-autographs-gold-n-a-caart-839": "own",
+    "2019-topps-clearly-authentic-autographs-green-caart-840": "own",
+    "2019-topps-clearly-authentic-autographs-orange-n-a-caart-841": "own",
+    "2019-topps-clearly-authentic-autographs-purple-n-a-caart-842": "own",
+    "2019-topps-clearly-authentic-autographs-red-caart-843": "own",
+    "2019-topps-chrome-sapphire-556-820": "own",
+    "2019-topps-chrome-sapphire-rookie-autographs-csart-824": "own",
+    "2019-topps-chrome-sapphire-rookie-autographs-green-csart-825": "own",
+    "2019-topps-chrome-sapphire-rookie-autographs-orange-csart-826": "own",
+    "2019-topps-chrome-sapphire-rookie-autographs-purple-n-a-csart-827": "own",
+    "2019-topps-chrome-sapphire-rookie-autographs-red-n-a-csart-828": "own",
+    "2019-topps-fire-autograph-patches-blue-n-a-faprt-850": "own",
+    "2019-topps-fire-15-848": "own",
+    "2019-topps-fire-autograph-patches-n-a-faprt-849": "own",
+    "2019-topps-fire-flame-15-854": "own",
+    "2019-topps-fire-magenta-15-858": "own",
+    "2019-topps-fire-relics-frrt-862": "own",
+    "2019-topps-fire-relics-magenta-frrt-865": "own",
+    "2019-topps-five-star-autographs-fsart-867": "own",
+    "2019-topps-fire-relics-green-frrt-863": "own",
+    "2019-topps-fire-relics-purple-frrt-866": "own",
+    "2019-topps-five-star-autographs-blue-fsart-868": "own",
+    "2019-topps-five-star-autographs-green-n-a-fsart-870": "own",
+    "2019-topps-five-star-autographs-orange-n-a-fsart-871": "own",
+    "2019-topps-five-star-autographs-purple-fsart-872": "own",
+    "2019-topps-five-star-autographs-red-n-a-fsart-873": "own",
+    "2019-topps-high-tek-future-tek-orange-ftrt-930": "own",
+    "2019-topps-gallery-18-874": "own",
+    "2019-topps-gallery-autographs-18-876": "own",
+    "2019-topps-gallery-private-issue-18-889": "own",
+    "2019-topps-gold-label-framed-autographs-glart-892": "own",
+    "2019-topps-gold-label-framed-autographs-black-75-glart-893": "own",
+    "2019-topps-gold-label-framed-autographs-blue-50-glart-894": "own",
+    "2019-topps-gold-label-framed-autographs-red-25-glart-896": "own",
+    "2019-topps-gypsy-queen-276-897": "own",
+    "2019-topps-gypsy-queen-bazooka-back-276-900": "own",
+    "2019-topps-gypsy-queen-gq-logo-swap-276-903": "own",
+    "2019-topps-gypsy-queen-indigo-276-905": "own",
+    "2019-topps-gypsy-queen-missing-nameplate-276-906": "own",
+    "2019-topps-heritage-real-one-autographs-hn-roart-913": "own",
+    "2019-topps-high-tek-59-916": "own",
+    "2019-topps-high-tek-autographs-htart-917": "own",
+    "2019-topps-high-tek-future-tek-autographs-ftrt-927": "own",
+    "2019-topps-high-tek-future-tek-ftrt-926": "own",
+    "2019-topps-high-tek-autographs-black-htart-918": "own",
+    "2019-topps-high-tek-autographs-gold-n-a-htart-919": "own",
+    "2019-topps-high-tek-autographs-orange-htart-920": "own",
+    "2019-topps-high-tek-autographs-pink-htart-921": "own",
+    "2019-topps-high-tek-autographs-purple-htart-922": "own",
+    "2019-topps-high-tek-autographs-red-n-a-htart-923": "own",
+    "2019-topps-inception-80-938": "own",
+    "2019-topps-inception-magenta-80-948": "own",
+    "2019-topps-inception-patch-autographs-199-iaprt-950": "own",
+    "2019-topps-inception-patch-autographs-magenta-iaprt-953": "own",
+    "2019-topps-inception-rookie-and-emerging-stars-autographs-200-resrt-962": "own",
+    "2019-topps-inception-rookie-and-emerging-stars-autographs-magenta-resrt-965": "own",
+    "2019-topps-inception-rookie-and-emerging-stars-autographs-blue-resrt-963": "own",
+    "2019-topps-inception-rookie-and-emerging-stars-autographs-orange-resrt-966": "own",
+    "2019-topps-inception-rookie-and-emerging-stars-autographs-red-resrt-967": "own",
+    "2019-topps-big-league-rookie-republic-autographs-black-and-white-rrart-756": "own",
+    "2019-topps-big-league-rookie-republic-autographs-gold-rrart-757": "own",
+    "2019-topps-transcendent-vip-party-19-topps-heritage-preview-reese-mcguire-n-a-109-37": "own"
+  },
+  "serials": {
+    "2016-bowman-chrome-prospects-orange-refractors-bcp132-73": {
+      "5": "own"
+    },
+    "2017-bowman-chrome-mini-prospects-orange-refractors-bcp177-108": {
+      "11": "own"
+    },
+    "2018-bowman-chrome-prospects-orange-refractors-bcp11-166": {
+      "11": "own"
+    },
+    "2018-bowman-chrome-prospects-orange-shimmer-refractors-bcp11-167": {
+      "16": "own"
+    },
+    "2019-absolute-rookie-autographs-holo-silver-46-209": {
+      "9": "own",
+      "15": "own"
+    },
+    "2019-bowman-platinum-foilfractor-n-a-16-243": {
+      "1": "own"
+    },
+    "2019-bowman-platinum-orange-16-247": {
+      "20": "own"
+    },
+    "2019-bowman-chrome-orange-refractors-28-230": {
+      "2": "own"
+    },
+    "2019-bowman-orange-28-240": {
+      "2": "own"
+    },
+    "2019-bowman-sterling-rookies-black-atomic-refractors-n-a-bsr62-269": {
+      "3": "own"
+    },
+    "2019-bowman-sterling-rookies-blue-refractors-bsr62-270": {
+      "1": "own"
+    },
+    "2019-bowman-sterling-rookies-printing-plates-black-n-a-bsr62-272": {
+      "1": "own"
+    },
+    "2019-bowman-sterling-rookies-printing-plates-cyan-n-a-bsr62-273": {
+      "1": "own"
+    },
+    "2019-bowman-sterling-rookies-printing-plates-yellow-n-a-bsr62-275": {
+      "1": "own"
+    },
+    "2019-bowman-sterling-rookies-red-refractors-n-a-bsr62-276": {
+      "3": "own",
+      "5": "own"
+    },
+    "2019-bowman-sterling-rookies-superfractors-n-a-bsr62-279": {
+      "1": "own"
+    },
+    "2019-bowman-chrome-mega-box-rookie-of-the-year-favorites-orange-refractors-royf11-227": {
+      "10": "own"
+    },
+    "2019-bowman-platinum-renowned-rookies-orange-rr10-256": {
+      "13": "own"
+    },
+    "2019-bowman-s-best-orange-refractors-68-297": {
+      "19": "own"
+    },
+    "2019-bowman-s-best-red-refractors-n-a-68-299": {
+      "2": "own"
+    },
+    "2019-bowman-s-best-best-of-19-autographs-atomic-refractors-b19rt-283": {
+      "19": "own"
+    },
+    "2019-bowman-s-best-best-of-19-autographs-red-refractors-n-a-b19rt-291": {
+      "4": "own"
+    },
+    "2019-diamond-kings-dk-material-signatures-holo-blue-25-42-309": {
+      "4": "own"
+    },
+    "2019-diamond-kings-dk-materials-holo-blue-25-42-313": {
+      "3": "own"
+    },
+    "2019-diamond-kings-dk-materials-purple-10-n-a-42-317": {
+      "7": "own"
+    },
+    "2019-diamond-kings-dk-signatures-holo-blue-25-42-319": {
+      "1": "own"
+    },
+    "2019-diamond-kings-artist-proof-masterpiece-n-a-141-305": {
+      "1": "own"
+    },
+    "2019-donruss-optic-rated-rookies-signatures-black-cracked-ice-25-38-367": {
+      "10": "own"
+    },
+    "2019-donruss-optic-rated-rookies-signatures-gold-n-a-38-369": {
+      "9": "own"
+    },
+    "2019-donruss-optic-rated-rookies-signatures-green-n-a-38-371": {
+      "3": "own"
+    },
+    "2019-donruss-signature-series-green-n-a-44-403": {
+      "5": "own"
+    },
+    "2019-donruss-signature-series-red-44-405": {
+      "16": "own"
+    },
+    "2019-donruss-optic-gold-rr-n-a-52-353": {
+      "1": "own",
+      "10": "own"
+    },
+    "2019-donruss-optic-green-cracked-ice-rr-n-a-52-356": {
+      "4": "own"
+    },
+    "2019-donruss-optic-red-cracked-ice-rr-n-a-52-380": {
+      "6": "own"
+    },
+    "2019-donruss-artist-proof-retro-n-a-239-330": {
+      "6": "own"
+    },
+    "2019-donruss-artist-proof-variations-retro-n-a-239-331": {
+      "4": "own"
+    },
+    "2019-donruss-career-stat-line-retro-14-n-a-239-332": {
+      "8": "own"
+    },
+    "2019-donruss-mother-s-day-ribbon-retro-239-344": {
+      "13": "own"
+    },
+    "2019-donruss-mother-s-day-ribbon-variations-retro-239-345": {
+      "23": "own"
+    },
+    "2019-donruss-press-proof-retro-n-a-239-387": {
+      "1": "own",
+      "3": "own"
+    },
+    "2019-donruss-season-stat-line-variations-retro-22-239-398": {
+      "11": "own"
+    },
+    "2019-finest-orange-refractors-52-439": {
+      "19": "own"
+    },
+    "2019-finest-red-refractors-n-a-52-441": {
+      "3": "own"
+    },
+    "2019-finest-superfractors-n-a-52-443": {
+      "1": "own"
+    },
+    "2019-finest-autographs-orange-refractors-fart-417": {
+      "19": "own"
+    },
+    "2019-finest-autographs-red-wave-refractors-n-a-fart-420": {
+      "3": "own"
+    },
+    "2019-finest-firsts-autographs-orange-refractors-ffart-429": {
+      "11": "own"
+    },
+    "2019-finest-firsts-autographs-orange-wave-refractors-ffart-430": {
+      "15": "own",
+      "21": "own"
+    },
+    "2019-finest-firsts-red-refractors-n-a-ffrt-435": {
+      "5": "own"
+    },
+    "2019-finest-firsts-superfractors-n-a-ffrt-436": {
+      "1": "own"
+    },
+    "2019-immaculate-collection-rookie-matinee-dual-memorabilia-autographs-red-n-a-11-516": {
+      "1": "own"
+    },
+    "2019-immaculate-collection-clutch-rookies-dual-memorabilia-autographs-green-n-a-13-454": {
+      "1": "own"
+    },
+    "2019-immaculate-collection-batting-stance-memorabilia-autographs-17-445": {
+      "12": "own"
+    },
+    "2019-immaculate-collection-batting-stance-memorabilia-autographs-prime-n-a-17-446": {
+      "10": "own"
+    },
+    "2019-immaculate-collection-dugout-collection-dual-memorabilia-autographs-25-40-461": {
+      "18": "own"
+    },
+    "2019-immaculate-collection-dugout-collection-dual-memorabilia-autographs-brand-logo-n-a-40-462": {
+      "1": "own"
+    },
+    "2019-immaculate-collection-dugout-collection-dual-memorabilia-autographs-laundry-tag-5-n-a-40-463": {
+      "4": "own"
+    },
+    "2019-immaculate-collection-dugout-collection-dual-memorabilia-autographs-prime-10-n-a-40-464": {
+      "7": "own"
+    },
+    "2019-immaculate-collection-immaculate-jumbo-jackets-5-n-a-29-486": {
+      "1": "own"
+    },
+    "2019-immaculate-collection-immaculate-swatches-laundry-tag-10-n-a-29-496": {
+      "6": "own"
+    },
+    "2019-immaculate-collection-immaculate-swatches-patch-8-n-a-29-498": {
+      "7": "own"
+    },
+    "2019-immaculate-collection-immaculate-swatches-team-logo-15-n-a-29-499": {
+      "2": "own",
+      "6": "own"
+    },
+    "2019-immaculate-collection-rookie-material-autographs-buttons-n-a-29-506": {
+      "1": "own"
+    },
+    "2019-panini-prizm-prizms-burgandy-shimmer-10-601": {
+      "8": "own",
+      "13": "own"
+    },
+    "2019-panini-prizm-prizms-shimmer-n-a-10-619": {
+      "6": "own"
+    },
+    "2019-panini-prizm-rookie-autographs-prizms-burgandy-shimmer-25-19-628": {
+      "3": "own"
+    },
+    "2019-panini-prizm-rookie-autographs-prizms-forest-green-flash-n-a-19-630": {
+      "1": "own"
+    },
+    "2019-panini-prizm-rookie-autographs-prizms-gold-n-a-19-631": {
+      "9": "own"
+    },
+    "2019-panini-national-treasures-rookie-signature-material-names-holo-gold-23-584": {
+      "22": "own"
+    },
+    "2019-panini-national-treasures-rookie-signature-material-names-holo-silver-n-a-23-585": {
+      "7": "own"
+    },
+    "2019-panini-america-s-pastime-material-signatures-black-n-a-28-526": {
+      "1": "own"
+    },
+    "2019-panini-america-s-pastime-material-signatures-gold-28-527": {
+      "7": "own"
+    },
+    "2019-panini-america-s-pastime-material-signatures-holo-silver-n-a-28-528": {
+      "4": "own"
+    },
+    "2019-panini-chronicles-green-n-a-42-536": {
+      "4": "own"
+    },
+    "2019-panini-chronicles-light-blue-n-a-42-537": {
+      "6": "own",
+      "8": "own"
+    },
+    "2019-panini-chronicles-pink-42-538": {
+      "10": "own"
+    },
+    "2019-panini-america-s-pastime-autographs-gold-45-519": {
+      "12": "own"
+    },
+    "2019-panini-america-s-pastime-autographs-holo-silver-n-a-45-520": {
+      "6": "own",
+      "10": "own"
+    },
+    "2019-panini-america-s-pastime-autographs-printing-plates-yellow-n-a-45-524": {
+      "1": "own"
+    },
+    "2019-panini-national-treasures-holo-gold-jsy-25-48-575": {
+      "17": "own"
+    },
+    "2019-panini-leather-and-lumber-rookie-baseball-signatures-black-gold-107-557": {
+      "23": "own"
+    },
+    "2019-panini-leather-and-lumber-rookie-baseball-signatures-gold-n-a-107-559": {
+      "7": "own"
+    },
+    "2019-panini-leather-and-lumber-rookie-lumber-signatures-black-n-a-107-569": {
+      "2": "own"
+    },
+    "2019-panini-leather-and-lumber-rookie-lumber-signatures-holo-silver-107-571": {
+      "21": "own"
+    },
+    "2019-topps-gallery-autographs-orange-18-879": {
+      "23": "own"
+    },
+    "2019-topps-gallery-orange-18-884": {
+      "12": "own"
+    },
+    "2019-topps-gallery-printing-plates-yellow-n-a-18-888": {
+      "1": "own"
+    },
+    "2019-topps-archives-blue-34-736": {
+      "25": "own"
+    },
+    "2019-topps-archives-gold-foilboard-n-a-34-739": {
+      "1": "own"
+    },
+    "2019-topps-high-tek-orange-59-933": {
+      "10": "own",
+      "22": "own"
+    },
+    "2019-topps-high-tek-red-n-a-59-936": {
+      "2": "own"
+    },
+    "2019-topps-inception-blue-80-941": {
+      "19": "own"
+    },
+    "2019-topps-gypsy-queen-black-n-a-276-901": {
+      "1": "own"
+    },
+    "2019-topps-gypsy-queen-red-n-a-276-908": {
+      "10": "own"
+    },
+    "2019-topps-allen-and-ginter-x-mini-red-n-a-354-721": {
+      "1": "own",
+      "3": "own",
+      "5": "own"
+    },
+    "2019-topps-chrome-sapphire-orange-556-821": {
+      "23": "own"
+    },
+    "2019-topps-chrome-sapphire-purple-n-a-556-822": {
+      "9": "own"
+    },
+    "2019-topps-chrome-sapphire-red-n-a-556-823": {
+      "1": "own"
+    },
+    "2019-topps-clearly-authentic-autographs-blue-caart-838": {
+      "22": "own"
+    },
+    "2019-topps-clearly-authentic-autographs-gold-n-a-caart-839": {
+      "1": "own"
+    },
+    "2019-topps-clearly-authentic-autographs-orange-n-a-caart-841": {
+      "5": "own"
+    },
+    "2019-topps-clearly-authentic-autographs-purple-n-a-caart-842": {
+      "1": "own",
+      "6": "own"
+    },
+    "2019-topps-chrome-sapphire-rookie-autographs-orange-csart-826": {
+      "1": "own"
+    },
+    "2019-topps-chrome-sapphire-rookie-autographs-purple-n-a-csart-827": {
+      "2": "own"
+    },
+    "2019-topps-chrome-sapphire-rookie-autographs-red-n-a-csart-828": {
+      "3": "own"
+    },
+    "2019-topps-fire-autograph-patches-blue-n-a-faprt-850": {
+      "15": "own"
+    },
+    "2019-topps-fire-autograph-patches-n-a-faprt-849": {
+      "8": "own",
+      "12": "own"
+    },
+    "2019-topps-fire-magenta-15-858": {
+      "4": "own"
+    },
+    "2019-topps-fire-relics-magenta-frrt-865": {
+      "17": "own"
+    },
+    "2019-topps-five-star-autographs-blue-fsart-868": {
+      "11": "own"
+    },
+    "2019-topps-five-star-autographs-green-n-a-fsart-870": {
+      "12": "own"
+    },
+    "2019-topps-five-star-autographs-orange-n-a-fsart-871": {
+      "5": "own"
+    },
+    "2019-topps-five-star-autographs-red-n-a-fsart-873": {
+      "1": "own"
+    },
+    "2019-topps-high-tek-future-tek-orange-ftrt-930": {
+      "10": "own"
+    },
+    "2019-topps-gold-label-framed-autographs-red-25-glart-896": {
+      "10": "own"
+    },
+    "2019-topps-high-tek-autographs-gold-n-a-htart-919": {
+      "1": "own"
+    },
+    "2019-topps-high-tek-autographs-orange-htart-920": {
+      "1": "own"
+    },
+    "2019-topps-high-tek-autographs-red-n-a-htart-923": {
+      "6": "own"
+    },
+    "2019-topps-inception-rookie-and-emerging-stars-autographs-blue-resrt-963": {
+      "20": "own"
+    },
+    "2019-topps-big-league-rookie-republic-autographs-black-and-white-rrart-756": {
+      "13": "own"
+    },
+    "2019-topps-transcendent-vip-party-19-topps-heritage-preview-reese-mcguire-n-a-109-37": {
+      "1": "own"
+    }
+  }
+}
