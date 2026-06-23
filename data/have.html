@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cards Owned</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      margin: 24px;
+      background: #f6f7f9;
+      color: #111;
+    }
+
+    header {
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      margin: 0 0 4px;
+    }
+
+    .meta {
+      color: #555;
+      font-size: 14px;
+    }
+
+    details {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      margin: 8px 0;
+      padding: 8px 12px;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    ul {
+      margin: 8px 0 4px 22px;
+      padding: 0;
+    }
+
+    li {
+      margin: 6px 0;
+    }
+  </style>
+</head>
+<body data-mode="have">
+  <header>
+    <h1>Cards Owned</h1>
+    <div class="meta"><span id="player"></span> · <span id="count"></span> · <span id="updated"></span></div>
+  </header>
+
+  <main id="list"></main>
+
+  <script src="public-list.js"></script>
+</body>
+</html>
